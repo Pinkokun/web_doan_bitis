@@ -1,0 +1,113 @@
+.page-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2f3640;
+    text-align: center;       /* ✅ canh giữa tiêu đề */
+    margin-bottom: 15px;
+}
+
+.btn-add {
+    display: inline-block;
+    padding: 6px 14px;       /* 🔹 nhỏ gọn hơn */
+    background-color: #44bd32;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;      /* 🔹 bo góc nhẹ */
+    font-size: 14px;         /* 🔹 chữ vừa phải */
+    font-weight: 500;
+    transition: 0.3s;
+    margin-bottom: 15px;     /* 🔹 cách bảng một chút */
+}
+
+.btn-add:hover {
+    background-color: #4cd137;
+}
+
+
+.table-container {
+    margin-top: 20px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* ✅ Bảng có đường phân cách giữa các cột */
+.table-account {
+    width: 100%;
+    border-collapse: collapse; /* Giúp đường viền liền nhau */
+    border: 1px solid #ccc;
+}
+
+.table-account th,
+.table-account td {
+    border-right: 1px solid #ccc; /* ✅ Đường phân cách dọc */
+    border-bottom: 1px solid #ddd;
+    padding: 12px 15px;
+    text-align: left; /* ✅ Canh lề trái */
+    vertical-align: middle;
+}
+
+.table-account th:last-child,
+.table-account td:last-child {
+    border-right: none; /* Không kẻ bên phải cột cuối */
+}
+
+.table-account th {
+    background-color: #273c75;
+    color: #fff;
+    font-weight: 600;
+}
+
+.table-account tr:nth-child(even) {
+    background-color: #f5f6fa;
+}
+
+.table-account tr:hover {
+    background-color: #dcdde1;
+    transition: 0.2s;
+}
+
+/* Nút hành động */
+.btn {
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 14px;
+    color: white;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.btn-edit {
+    background-color: #0097e6;
+}
+
+.btn-edit:hover {
+    background-color: #00a8ff;
+}
+
+.btn-delete {
+    background-color: #e84118;
+}
+
+.btn-delete:hover {
+    background-color: #ff4757;
+}
+
+/* Vai trò */
+.role {
+    padding: 5px 10px;
+    border-radius: 12px;
+    color: #000000;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.role.admin {
+    background-color: #e1b12c;
+}
+
+.role.user {
+    background-color: #0097e6;
+}

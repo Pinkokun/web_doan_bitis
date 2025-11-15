@@ -1,0 +1,129 @@
+/* =========================
+   🎯 CSS THỐNG KÊ SẢN PHẨM
+   ========================= */
+
+/* Tổng layout trang */
+.thongke-container {
+    padding: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Tiêu đề chính */
+.thongke-container h1 {
+    text-align: center;
+    color: #2563eb;
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+/* =========================
+   🧮 THẺ THỐNG KÊ TỔNG QUAN
+   ========================= */
+.thongke-cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.card {
+    flex: 1;
+    text-align: center;
+    color: white;
+    padding: 25px 10px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.card-number {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+/* Màu sắc riêng */
+.card.blue {
+    background-color: #ef2a2a; /* Xanh dương */
+}
+
+.card.green {
+    background-color: #22c55e; /* Xanh lá */
+}
+
+.card.yellow {
+    background-color: #facc15; /* Vàng */
+    color: #333;
+}
+
+/* Responsive cho mobile */
+@media (max-width: 768px) {
+    .thongke-cards {
+        flex-direction: column;
+    }
+}
+
+/* =========================
+   📋 BẢNG THỐNG KÊ
+   ========================= */
+.table-box {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    padding: 20px;
+    margin-bottom: 40px;
+}
+
+.table-box h2 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    color: #333;
+}
+
+.table-box table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.table-box th,
+.table-box td {
+    border: 1px solid #ccc;
+    padding: 10px 14px;
+}
+
+.table-box th {
+    background-color: #f8fafc;
+    font-weight: 600;
+    text-align: left;
+}
+
+.table-box tr:hover {
+    background-color: #f9fafb;
+}
+
+/* =========================
+   📈 BIỂU ĐỒ
+   ========================= */
+.chart-box {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    padding: 20px;
+}
+
+.chart-box h2 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    color: #333;
+}

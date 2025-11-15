@@ -1,0 +1,89 @@
+/* === FORM ADD CATEGORY === */
+.title {
+    color: #c23616;
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.btn-back {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #0984e3;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.2s;
+    position: absolute;
+    top:70px;
+    left: 650px;
+}
+
+.btn-back:hover {
+    text-decoration: underline;
+    color: #0652dd;
+}
+
+.form-add-category {
+    background-color: #fff;
+    padding: 25px 30px;
+    max-width: 500px;
+    margin: 0 auto;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #2d3436;
+}
+
+.form-group input[type="text"],
+.form-group textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #0984e3;
+    box-shadow: 0 0 3px rgba(9, 132, 227, 0.4);
+}
+
+/* === BUTTON === */
+.btn {
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    color: white;
+    font-size: 15px;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.btn-primary {
+    background-color: #0097e6;
+    transition: 0.2s;
+}
+.btn-primary:hover {
+    background-color: #0984e3;
+}
+
+/* === MESSAGE === */
+.message {
+    margin-top: 20px;
+    text-align: center;
+    color: #c23616;
+    font-weight: 500;
+}

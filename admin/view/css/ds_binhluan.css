@@ -1,0 +1,95 @@
+/* === TIÊU ĐỀ === */
+.page-title-left {
+    font-size: 22px;
+    font-weight: bold;
+    text-align: left; /* ✅ canh lề trái */
+    margin-bottom: 20px;
+    color: #2f3640;
+}
+
+/* === BẢNG === */
+.table-comments {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-top: 10px;
+    text-align: left; /* ✅ canh chữ bên trái toàn bảng */
+}
+
+/* Header */
+.table-comments thead {
+    background-color: #0097e6;
+    color: #fff;
+}
+
+.table-comments th {
+    padding: 12px 14px;
+    font-weight: 600;
+    font-size: 15px;
+    border-right: 1px solid rgba(255,255,255,0.3);
+}
+
+.table-comments th:last-child {
+    border-right: none;
+}
+
+/* Body */
+.table-comments td {
+    padding: 12px 14px;
+    border-bottom: 1px solid #ddd;
+    border-right: 1px solid #eee;
+    font-size: 14px;
+    color: #2f3640;
+    vertical-align: top;
+}
+
+.table-comments td:last-child {
+    border-right: none;
+}
+
+/* Dòng xen kẽ */
+.table-comments tbody tr:nth-child(even) {
+    background-color: #f5f6fa;
+}
+
+/* Hover */
+.table-comments tbody tr:hover {
+    background-color: #e8f5ff;
+}
+
+/* Ô nội dung */
+.comment-text {
+    max-width: 400px;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+/* === NÚT XÓA === */
+.btn-delete {
+    background-color: #e84118;
+    color: #fff;
+    padding: 6px 12px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.btn-delete:hover {
+    background-color: #c23616;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .table-comments th, .table-comments td {
+        padding: 8px;
+        font-size: 13px;
+    }
+
+    .comment-text {
+        max-width: 200px;
+    }
+}

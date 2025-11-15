@@ -1,0 +1,109 @@
+/* ==========================
+   🎯 TRANG ĐĂNG NHẬP ADMIN
+   ========================== */
+
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #3b82f6, #06b6d4);
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Khung đăng nhập chính */
+.login-container {
+    background: #fff;
+    padding: 40px 50px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    width: 360px;
+    text-align: center;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Hiệu ứng hiện khung */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Tiêu đề */
+.login-form h2 {
+    color: #2563eb;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+/* Thông báo lỗi */
+.error {
+    background-color: #fee2e2;
+    color: #b91c1c;
+    border-radius: 6px;
+    padding: 8px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+/* Ô nhập */
+.form-group {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 15px;
+    transition: border-color 0.2s;
+}
+
+.form-group input:focus {
+    border-color: #3b82f6;
+    outline: none;
+}
+
+/* Nút đăng nhập */
+.btn-login {
+    width: 100%;
+    background-color: #2563eb;
+    color: white;
+    font-size: 16px;
+    padding: 12px 0;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.25s ease;
+    font-weight: bold;
+}
+
+.btn-login:hover {
+    background-color: #1d4ed8;
+}
+
+/* Ghi chú */
+.note {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #555;
+}
+
+.note a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.note a:hover {
+    text-decoration: underline;
+}
